@@ -12,7 +12,7 @@
 
     *   Know where to find additional sources of information on how to program microservices on Spring middleware platforms.
 
-2. **What are your assumptions about--and expectations for--students taking CS 253?**
+2. **What are your assumptions about--and expectations for--students taking CS 395?**
 
     This material is intended for self-motivated students who
 
