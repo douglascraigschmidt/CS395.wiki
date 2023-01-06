@@ -4,11 +4,11 @@ If you need to discuss issues outside of these times please contact me.
 <B>Monday</B>
 * 10am to 11am: Doug Schmidt (in front of the Wond'ry)
 
-Tuesday
+<B>Tuesday</B>
 
-Wednesday
+<B>Wednesday</B>
 * 10am to 11am: Doug Schmidt (in front of the Wond'ry)
 
-Thursday
+<B>Thursday</B>
 
-Friday
+<B>Friday</B>
