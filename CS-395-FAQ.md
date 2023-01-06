@@ -2,28 +2,28 @@
 
     Upon completing this course, students should be able to:
 
-    *   Recognize the inherent and accidental complexities involved with developing concurrent and parallel software in Java running on the Android and Spring middleware platforms.
+    *   Recognize the inherent and accidental complexities involved with developing concurrent and parallel microservices in Java running on the Spring WebMVC and WebFlux middleware platforms.
 
     *   Understand how pattern-oriented software architecture and framework techniques can and cannot help to alleviate these complexities.
 
-    *   Be fluent in the use of modern Java object-oriented and functional programming mechanisms, particularly as they pertain to concurrent and parallel programs.
+    *   Be fluent in the use of modern Java object-oriented, functional programming, and reactive programming mechanisms, particularly as they pertain to concurrent and parallel microservices.
 
-    *   Apply patterns and frameworks to develop reusable and resilient concurrent and parallel applications and services using the Java programming language and Android/Spring middleware platforms.
+    *   Apply patterns and frameworks to develop reusable and resilient concurrent and parallel microservices using the Java programming language and Spring middleware platforms.
 
-    *   Know where to find additional sources of information on how to program mobile applications and services on Android handheld systems.
+    *   Know where to find additional sources of information on how to program microservices on Spring middleware platforms.
 
 2. **What are your assumptions about--and expectations for--students taking CS 253?**
 
     This material is intended for self-motivated students who
 
-    *   Know Java, Android Studio, and Git (or can learn them quickly on their own)
-    *   Want to understand both the concepts and practice of developing mobile software applications and services
-    *   Are curious about how the Java and Android software stacks are designed and implemented
+    *   Know modern Java, IntelliJ, and Git (or can learn them quickly on their own)
+    *   Want to understand both the concepts and practice of developing concurrent and parallel microservices
+    *   Are curious about how the Java and Spring software stacks are designed and implemented
     *   Are willing/able to carefully read/follow the instructions in the course assignments and announcements.
 
-3. **Can students take this course if they have little/no prior experience programming Java in Android Studio?**
+3. **Can students take this course if they have little/no prior experience programming Java in IntelliJ?**
 
-    This course assumes that students are comfortable programming in Java and Android. If you don't have any Java or Android programming experience you should watch the material available at the [Android App Development](https://www.coursera.org/specializations/android-app-development) Coursera specialization website.
+    This course assumes that students are comfortable programming in Java and IntelliJ. If you don't have any Java  programming experience you should watch the material available at the [Android App Development](https://www.coursera.org/specializations/android-app-development) Coursera specialization website.
 
 4. **What happens if we don't submit our code for instructor review by the deadline?**
 
@@ -35,7 +35,7 @@
 
 6. **Who is eligible to enroll in this class and access the material?**
 
-    Anyone is welcome to view the [programming assignments](https://github.com/douglascraigschmidt/CS253/tree/master/assignments) and [lecture material](http://www.dre.vanderbilt.edu/~schmidt/cs253#lectures). However, only Vanderbilt students can enroll in this class and access the other material at the course website. Much of this material is available in my [LiveLessons](http://www.dre.vanderbilt.edu/~schmidt/LiveLessons) tutorial videos.
+    Anyone is welcome to view the [programming assignments](https://github.com/douglascraigschmidt/CS395/tree/master/assignments) and [lecture material](http://www.dre.vanderbilt.edu/~schmidt/cs395#lectures). However, only Vanderbilt students can enroll in this class and access the other material at the course website. Much of this material is available in my [LiveLessons](http://www.dre.vanderbilt.edu/~schmidt/LiveLessons) tutorial videos.
 
 7. **When will the screencasts and PDF slides of the class lectures be available?**
     The screencasts and PDF slides will be posted later in the day after the class lecture is given. There are typically two lectures a week (Monday and Wednesday), but the lectures aren't always published as screencasts, depending on what is covered that day. In particular, the answers to quizzes and programming assignments aren't posted as screencasts.  Moreover, the slides (and topics covered) often change right up to the start of class, so they are not available ahead of time.  
@@ -45,26 +45,24 @@
     It is not necessary to include comments at the top of your source code files with your name, email, honor code statement, assignment name, date, etc. since
 
     *   We're using GitLab, so the course staff know whose code we're reviewing
-    *   The Vanderbilt [Honor Code](http://www.vanderbilt.edu/student_handbook/the-honor-system) applies to everything we do in CS 253, as per discussions in the first class.
+    *   The Vanderbilt [Honor Code](http://www.vanderbilt.edu/student_handbook/the-honor-system) applies to everything we do in CS 395, as per discussions in the first class.
 
 9. **How should student GitLab accounts be created and structured?**
 
-    Each student should create a single GitLab account and submit the ID to the Google Survey sent via email. The GitLab repository should be private and structured like the assignment folder [here](https://github.com/douglascraigschmidt/CS253/), i.e., there should be a separate directory for each assignment. Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
+    Each student should create a single GitLab account and submit the ID to the Google Survey sent via email. The GitLab repository should be private and structured like the assignment folder [here](https://github.com/douglascraigschmidt/CS395/), i.e., there should be a separate directory for each assignment. Failure to follow this structure will prevent the course staff from grading programming assignment submissions.
 
 10. **What is the process for initial submissions and resubmissions of programming assignments?**
 
-    Please see the instructions [here](http://www.dre.vanderbilt.edu/~schmidt/cs253/assignments.html).
+    Please see the instructions [here](http://www.dre.vanderbilt.edu/~schmidt/cs395/assignments.html).
 
 11. **Where is the source code described in this course?**
 
-    We've created a GitHub repository for the CS 253 assignments and examples, which you can access [here](https://github.com/douglascraigschmidt/CS253). You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code [here](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java) and you can browse all the Android source code online [here](https://android.googlesource.com).
+    We've created a GitHub repository for the CS 395 assignments and examples, which you can access [here](https://github.com/douglascraigschmidt/CS395). You can either install/use GitHub to access each folder in the repository (recommended) or you can download it in a single zip file (not recommended). You can browse all the Java 8 source code [here](http://grepcode.com/file/repository.grepcode.com/java/root/jdk/openjdk/8-b132/java).
 
 12. **How can we learn more about object-oriented and functional programming in modern Java?**
 
     To learn about object-oriented programming in Java please enroll for free sessions of the Android App Development MOOC Specialization by going to the individual MOOCs at
-    *   https://www.coursera.org/learn/java-for-android, 
-    *   https://www.coursera.org/learn/androidapps, or 
-    *   https://www.coursera.org/learn/androidapps-2 
+    *   https://www.coursera.org/learn/java-for-android 
    
     you can enroll in them without being asked to pay and simply "audit" the courses. In contrast, if you go [here](https://www.coursera.org/specializations/android-app-development) you will be asked to pay and receive a verified certificate for the courses, which you probably don't want to do.  Likewise, to learn about functional programming in modern Java please check out my [YouTube playlist](https://www.youtube.com/playlist?list=PLZ9NgFYEMxp57EQIDnyQ3F-8EqW4ejz8V).
 
@@ -74,7 +72,7 @@
 
     * Make sure you have a remote (called skeletons or whatever you want) set up for the GitHub repository 
 
-        `git remote add skeletons git@github.com:douglascraigschmidt/CS253.git`
+        `git remote add skeletons git@github.com:douglascraigschmidt/CS395.git`
 
     * Pull the changes in from the GitHub repository 
 
@@ -88,31 +86,22 @@
 
     The quizzes will be structured as short written answers to questions that are derived from the lectures, questions asked in class and/or on Piazza, and programming assignments.  Each quiz will include topics covered since the previous quiz (up to, but not including topics covered the day of the quiz itself since it wouldn't be possible to study for that material prior to the quiz).  A good way to study for the quizzes is to (re)watch the videos, (re)read the slides, and review the material covered on Piazza after the previous quiz.  It's particularly important to understand the common programming problems identified in the "frequently made mistakes" videos  and know how to resolve these types of problems.
 
-15. **How Can We Match the Version of Android Studio with the build.gradle Files?**
+15. **How do we find out our grades on the programming assignments?**
 
-    The "android" variable in the root build.gradle file in each assignment should always be changed to match the Android Studio IDE that's being used. For example, if you're using Android Studio 4.1.0 (which is the n.n.n version
-number found in the Android Studio IDE "about" dialog) then the "android" variable in build.gradle should be
+    You can determine your grades on the programming assignments by running the regression tests provided with each assignment project.  There's a 5% deduction for each failed test.  It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will also receive a 5% penalty for not passing earlier tests.  Moreover, you must run the regression tests prior to submitting your initial solution and push a screenshot of the results in a file named RESULTS to your GitLab repo or your program will not be reviewed.
 
-                android : '4.1.0'
-
-    Normally the IDE will prompt you to automatically upgrade that version number when you load an old project. But sometimes students miss that prompt or dismiss it, so if you're having weird problems then you'll need to update this value in the build.gradle file manually.
-
-16. **How do we find out our grades on the programming assignments?**
-
-    You can determine your grades on the programming assignments by running the auto-grader that's included in the gradle tab.  There's a 5% deduction for each failed test.  It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will also receive a 5% penalty for not passing earlier tests.  Moreover, you must run the auto-grader prior to submitting your initial solution and push the resulting GRADE file to your GitLab repo or your program will not be reviewed.
-
-17. **Since we are to work individually on assignments how we can collaborate effectively or meaningfully with other students via Piazza, with external resources (e.g. tutors etc.), during office hours?**
+16. **Since we are to work individually on assignments how we can collaborate effectively or meaningfully with other students via Piazza, with external resources (e.g. tutors etc.), during office hours?**
 
     This class is just all other Vandy non-group-oriented CS courses, i.e., all your work must be your own, which means that you can't collaborate with other students or tutors on graded assessments (e.g., quizzes and programming assignments). Naturally, you are welcome to post general questions to piazza. However, if you have specific questions about your code please don't post your code to piazza, but instead come to office hours or send me a "private" post on piazza. You are also welcome to ask specific questions about your solutions during office hours, just like any other course in Vandy CS.
 
-18. **When are the final revised submissions due for each programming assignment?**
+17. **When are the final revised submissions due for each programming assignment?**
 
-    The date for the revised version of each assignment will be posted [here](https://github.com/douglascraigschmidt/CS253/wiki/Assignment-Deadlines) after I have reviewed the initial submissions of that assignment and have thus been able to assess how much time will be required for students to address my comments. Two-part assignments (e.g., assignment 1a and assignment 1b) will be graded as a single unit after the final solution for the "b" part of the assignment has been submitted, so make sure to integrate your solution for assignment "a" into your solution for assignment *b, along with your (updated) solutions for all previous assignments. There will be a separate Google submission form for the initial parts of each of these two-part assignments. However, there will be no Google submission form for the final solution for each assignment, i.e., you simply need to push your code by the deadline.
+    The date for the revised version of each assignment will be posted [here](https://github.com/douglascraigschmidt/CS395/wiki/Assignment-Deadlines) after I have reviewed the initial submissions of that assignment and have thus been able to assess how much time will be required for students to address my comments. Two-part assignments (e.g., assignment 1a and assignment 1b) will be graded as a single unit after the final solution for the "b" part of the assignment has been submitted, so make sure to integrate your solution for assignment "a" into your solution for assignment *b, along with your (updated) solutions for all previous assignments. There will be a separate Google submission form for the initial parts of each of these two-part assignments. However, there will be no Google submission form for the final solution for each assignment, i.e., you simply need to push your code by the deadline.
 
-19. **How can we get help on our programming assignments?**
+18. **How can we get help on our programming assignments?**
 
     If you need help on your programming assignments please post questions to the piazza discussion forum.  If your question requires the course staff to inspect your source code or project configuration please post the question privately after first pushing your code and project to your GitLab repo.  Make sure to indicate which GitLab repo belongs to you so that we can review the right project efficiently.
 
-20. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
+19. **Is It Necessary to Fix Defects from Previous Assignments in Later Assignments or is Each Assignment Graded Independently?**
 
     It's very important that later assignment submissions fix any/all problems identified by the unit tests in previous assignments.  In particular, the goal should be to pass 100% of the unit tests for any given assignment.  To incentivize this "cumulative quality" model, each unit test from a previous assignment that is not fixed in a current assignment will receive a 5% penalty.
