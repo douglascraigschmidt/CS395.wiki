@@ -17,5 +17,5 @@ The following are the various due dates for the programming assignments in this 
 * Revised submission: With the final submission of assignment 2
 
 [Assignment 2b](https://github.com/douglascraigschmidt/CS395/tree/master/assignment2b)
-* Initial submission: Wednesday, March 27th, 2023 by 11:59pm
+* Initial submission: Monday, March 27th, 2023 by 11:59pm
 * Revised submission: With the final submission of assignment 2
