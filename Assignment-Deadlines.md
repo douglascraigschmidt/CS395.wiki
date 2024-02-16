@@ -10,4 +10,4 @@ The following are the various due dates for the programming assignments in this 
 
 [Assignment 1c](https://github.com/douglascraigschmidt/CS395/tree/master/assignment1c)
 * Initial submission: Wednesday, February 14th, 2024 by 11:59pm
-* Revised submission: with assignment 1 final submission
+* Revised submission: Tuesday, February 20th, 2024 by 11:59pm
